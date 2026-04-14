@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Calculator.css">
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div class="calc">
+        <div class="display">
+            <input type="text" id="input">
+            <input type="text" id="result">
+        </div>
+
+        <div class="advancebtn">
+            <input type="button" value="AC" onclick="allClear()">
+            <input type="button" value="BS" onclick="Backspace()">
+            <input type="button" value="History">
+        </div>
+
+        <div class="btns">
+            <input type="button" class="btn" value="7">
+            <input type="button" class="btn" value="8">
+            <input type="button" class="btn" value="9">
+            <input type="button" class="btn op" value="/">
+            <input type="button" class="btn" value="4">
+            <input type="button" class="btn" value="5">
+            <input type="button" class="btn" value="6">
+            <input type="button" class="btn op" value="*">
+            <input type="button" class="btn" value="1">
+            <input type="button" class="btn" value="2">
+            <input type="button" class="btn" value="3">
+            <input type="button" class="btn op" value="-">
+            <input type="button" class="btn" value=".">
+            <input type="button" class="btn" value="0">
+            <input type="button" class="equal" id="ebtn" value="=" onclick="equal()">
+            <input type="button" class="btn op" value="+">
+        </div>
+    </div>
+</body>
+<script src="Calculator.js"></script>
+</html>

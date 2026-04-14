@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    color: white;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    gap: 1rem;
+    background: linear-gradient(black,teal);
+}
+
+.calc{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    /* border: 2px solid red; */
+    flex-direction: column;
+    border-radius: 1rem;
+    padding: 5rem;
+    gap: 5PX;
+}
+
+.display{
+    background-color: black;
+    /* border: 2px solid red; */
+    width: 100%;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.display input{
+    width: 100%;
+    padding: 10px;
+    font-size: 1.5rem;
+    background-color: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    text-align: right;
+}
+
+.advancebtn{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2px;
+}
+
+.advancebtn input{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    border: none;
+}
+
+.btns{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1px;
+}
+
+.btn, .equal{
+    padding: 1rem 2rem;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    /* font-size: 1.1rem; */
+    border: none;
+    width: 100%;
+}
+
+.btn:hover, .advancebtn:hover, .equal:hover{
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.btn:active, .advancebtn:active, .equal:active{
+    background-color: black;
+    cursor: pointer;
+}
+
+.op{
+    color: yellow;
+    font-size: 1.5rem;
+}
+
+.equal{
+    font-size: 1.5rem;
+    color: purple;
+}
